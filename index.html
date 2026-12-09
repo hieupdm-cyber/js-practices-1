@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HeroQuest Game Web</title>
+    <script>
+        // Giả lập một tác vụ rất nặng làm đơ trình duyệt
+        for(let i = 0; i < 1000000000; i++) {}
+        // LỖI LOGIC TƯƠNG TÁC: Chưa xử lý trường hợp người dùng bấm Cancel (trả về null)
+        let playerName = prompt("Chào mừng đến với HeroQuest! Nhập tên của bạn:");
+        alert("Chào " + playerName);
+        let isAdult = confirm("Bạn đã đủ 18 tuổi chưa?");
+        if (isAdult == true) {
+            alert("Chúc bạn chơi game vui vẻ!");
+        } else {
+            alert("Bạn chưa đủ tuổi, nhưng thôi cứ vào đi!"); // Logic sai yêu cầu thực tế
+        }
+    </script>
+</head>
+<body>
+    <h1>Chào mừng đến với Thế giới HeroQuest</h1>
+    <p>Nội dung game siêu hấp dẫn hiển thị ở đây...</p>
+    </body>
+</html>
